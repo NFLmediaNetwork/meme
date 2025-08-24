@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>MemeVerse - Site de Meme-uri</title>
+  <link rel="stylesheet" href="style.css"/>
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <!-- ================= NAVBAR ================= -->
+  <header class="navbar">
+    <div class="logo">🔥 MemeVerse</div>
+    <nav class="nav-links">
+      <a href="#home">Acasă</a>
+      <a href="#gallery">Meme-uri</a>
+      <a href="#trending">Trending</a>
+      <a href="#leaderboard">Leaderboard</a>
+      <a href="#blog">Blog</a>
+      <a href="#feed">Feed</a>
+      <a href="#profile">Profil</a>
+      <a href="#stats">Statistici</a>
+      <a href="#monetizare">Monetizare</a>
+      <a href="#contact">Contact</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <button id="theme-toggle">🌙</button>
+  </header>
+
+  <!-- ================ HERO SECTION ================ -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <h1>Bine ai venit pe MemeVerse!</h1>
+      <p>Creează, distribuie și bucură-te de cele mai tari meme-uri ale momentului.</p>
+      <button class="cta-btn">Încarcă un Meme</button>
+    </div>
+    <div class="hero-image">
+      <img src="https://i.imgur.com/JZyZC1T.png" alt="Hero Meme">
+    </div>
+  </section>
+
+  <!-- ================ GALLERY ================ -->
+  <section id="gallery" class="gallery">
+    <h2>🎨 Galerie Meme-uri</h2>
+    <div class="gallery-filters">
+      <button data-filter="all">Toate</button>
+      <button data-filter="funny">Amuzante</button>
+      <button data-filter="gaming">Gaming</button>
+      <button data-filter="trend">Trend</button>
+      <button data-filter="edu">Educație</button>
+    </div>
+    <div class="gallery-grid">
+      <!-- Exemple de carduri -->
+      <div class="meme-card" data-category="funny">
+        <img src="https://i.imgur.com/funny1.jpg" alt="Funny Meme">
+        <div class="meme-info">
+          <h3>Meme Funny 1</h3>
+          <p>Autor: <span class="author">Andrei</span></p>
+          <button class="like-btn">👍 <span>12</span></button>
+          <button class="dislike-btn">👎 <span>1</span></button>
+        </div>
+      </div>
+      <div class="meme-card" data-category="gaming">
+        <img src="https://i.imgur.com/game2.jpg" alt="Gaming Meme">
+        <div class="meme-info">
+          <h3>Gaming Rage</h3>
+          <p>Autor: <span class="author">Maria</span></p>
+          <button class="like-btn">👍 <span>34</span></button>
+          <button class="dislike-btn">👎 <span>4</span></button>
+        </div>
+      </div>
+      <!-- vor fi adăugate sute prin JS -->
+    </div>
+  </section>
+
+  <!-- ================ TRENDING SECTION ================ -->
+  <section id="trending" class="trending">
+    <h2>🔥 Meme-uri Trending</h2>
+    <div class="trending-list">
+      <article class="trending-item">
+        <img src="https://i.imgur.com/trend1.jpg" alt="Trend Meme">
+        <div class="trend-info">
+          <h3>Meme Epic</h3>
+          <p>+150 like-uri în ultimele 24h</p>
+        </div>
+      </article>
+      <article class="trending-item">
+        <img src="https://i.imgur.com/trend2.jpg" alt="Trend Meme">
+        <div class="trend-info">
+          <h3>Top Meme Gaming</h3>
+          <p>+200 like-uri în ultimele 24h</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ================ LEADERBOARD SECTION ================ -->
+  <section id="leaderboard" class="leaderboard">
+    <h2>🏆 Leaderboard Creatori</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>Utilizator</th>
+          <th>XP</th>
+          <th>Badge</th>
+        </tr>
+      </thead>
+      <tbody id="leaderboard-body">
+        <tr>
+          <td>1</td>
+          <td>Andrei</td>
+          <td>1200</td>
+          <td><span class="badge gold">Gold</span></td>
+        </tr>
+        <tr>
+          <td>2</td>
+          <td>Maria</td>
+          <td>950</td>
+          <td><span class="badge silver">Silver</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- ================ BLOG SECTION ================ -->
+  <section id="blog" class="blog">
+    <h2>📝 Blog MemeVerse</h2>
+    <div class="blog-grid">
+      <article class="blog-card">
+        <h3>Evoluția Meme-urilor în 2025</h3>
+        <p>Meme-urile au devenit un adevărat limbaj global...</p>
+        <button class="read-more">Citește mai mult</button>
+      </article>
+      <article class="blog-card">
+        <h3>Top 10 Meme-uri Gaming</h3>
+        <p>Jocurile video au inspirat unele dintre cele mai amuzante meme-uri...</p>
+        <button class="read-more">Citește mai mult</button>
+      </article>
+    </div>
+  </section>
+
+  <!-- ================ FEED SECTION ================ -->
+  <section id="feed" class="feed">
+    <h2>📢 Feed-ul tău</h2>
+    <div class="feed-post">
+      <div class="feed-header">
+        <img src="https://i.pravatar.cc/40?img=5" alt="User Avatar"/>
+        <span class="username">Alex</span>
+      </div>
+      <p>Check out noul meu meme de gaming! 🔥</p>
+      <img src="https://i.imgur.com/feed1.jpg" alt="Feed Meme"/>
+      <button class="like-btn">👍 <span>50</span></button>
+    </div>
+    <div class="feed-post">
+      <div class="feed-header">
+        <img src="https://i.pravatar.cc/40?img=12" alt="User Avatar"/>
+        <span class="username">Ioana</span>
+      </div>
+      <p>Am descoperit un template genial pentru meme-uri! 😂</p>
+      <img src="https://i.imgur.com/feed2.jpg" alt="Feed Meme"/>
+      <button class="like-btn">👍 <span>75</span></button>
+    </div>
+  </section>
+
+  <!-- CONTINUARE cu PROFILE, STATS, MONETIZARE, CONTACT, FAQ -->
+  <!-- ================ PROFILE SECTION ================ -->
+  <section id="profile" class="profile">
+    <h2>👤 Profil Utilizator</h2>
+    <div class="profile-card">
+      <div class="profile-avatar">
+        <img src="https://i.pravatar.cc/150?img=20" alt="User Avatar"/>
+        <button class="change-avatar">Schimbă Avatar</button>
+      </div>
+      <div class="profile-info">
+        <h3 id="profile-name">Utilizator: <span>Guest123</span></h3>
+        <p>Bio: <span id="profile-bio">Îmi plac meme-urile și cafeaua. ☕</span></p>
+        <p>Nivel: <span id="profile-level">3</span></p>
+        <p>XP: <span id="profile-xp">250</span></p>
+        <div class="profile-badges">
+          <span class="badge bronze">Bronze</span>
+          <span class="badge active">Meme Creator</span>
+        </div>
+        <button class="edit-profile">Editează Profil</button>
+      </div>
+    </div>
+
+    <!-- Achievements -->
+    <div class="achievements">
+      <h3>🏅 Realizări</h3>
+      <ul>
+        <li>✅ Primul Meme Publicat</li>
+        <li>🔥 100 Like-uri strânse</li>
+        <li>👑 Top 10 Leaderboard</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ================ STATS SECTION ================ -->
+  <section id="stats" class="stats">
+    <h2>📊 Statistici Comunitate</h2>
+    <div class="stats-grid">
+      <div class="stat-card">
+        <h3>Total Meme-uri</h3>
+        <p id="stat-memes">1520</p>
+      </div>
+      <div class="stat-card">
+        <h3>Total Utilizatori</h3>
+        <p id="stat-users">348</p>
+      </div>
+      <div class="stat-card">
+        <h3>Like-uri Generate</h3>
+        <p id="stat-likes">47,200</p>
+      </div>
+      <div class="stat-card">
+        <h3>Comentarii</h3>
+        <p id="stat-comments">12,580</p>
+      </div>
+    </div>
+
+    <canvas id="chart-stats" width="400" height="200"></canvas>
+  </section>
+
+  <!-- ================ MONETIZATION SECTION ================ -->
+  <section id="monetizare" class="monetizare">
+    <h2>💰 Monetizare MemeVerse</h2>
+    <p>Transformă pasiunea pentru meme-uri într-o sursă de venit!</p>
+    <div class="monetizare-options">
+      <div class="monet-card">
+        <h3>Ads Revenue</h3>
+        <p>Câștigă bani prin vizualizările aduse meme-urilor tale.</p>
+        <button>Activează</button>
+      </div>
+      <div class="monet-card">
+        <h3>Premium Creators</h3>
+        <p>Oferă conținut exclusiv fanilor tăi fideli.</p>
+        <button>Începe acum</button>
+      </div>
+      <div class="monet-card">
+        <h3>Donations</h3>
+        <p>Primește donații direct de la comunitate.</p>
+        <button>Conectează PayPal</button>
+      </div>
+    </div>
+
+    <table class="earnings-table">
+      <thead>
+        <tr>
+          <th>Luna</th>
+          <th>Meme-uri Publicate</th>
+          <th>Venituri (RON)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Ianuarie</td>
+          <td>32</td>
+          <td>450 RON</td>
+        </tr>
+        <tr>
+          <td>Februarie</td>
+          <td>28</td>
+          <td>390 RON</td>
+        </tr>
+        <tr>
+          <td>Martie</td>
+          <td>41</td>
+          <td>520 RON</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- ================ CONTACT SECTION ================ -->
+  <section id="contact" class="contact">
+    <h2>📩 Contactează-ne</h2>
+    <form id="contact-form">
+      <label for="name">Nume:</label>
+      <input type="text" id="name" name="name" required />
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" required />
+
+      <label for="message">Mesaj:</label>
+      <textarea id="message" name="message" rows="5" required></textarea>
+
+      <button type="submit">Trimite</button>
+    </form>
+  </section>
+
+  <!-- ================ FAQ SECTION ================ -->
+  <section id="faq" class="faq">
+    <h2>❓ Întrebări Frecvente</h2>
+    <div class="faq-item">
+      <button class="faq-question">Cum încarc un meme? <span>+</span></button>
+      <div class="faq-answer">
+        <p>Apasă butonul „Încarcă Meme” din pagina principală și adaugă imaginea ta.</p>
+      </div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-question">Cum pot câștiga bani? <span>+</span></button>
+      <div class="faq-answer">
+        <p>Prin activarea opțiunilor de monetizare: Ads, Premium, Donații.</p>
+      </div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-question">Este MemeVerse gratuit? <span>+</span></button>
+      <div class="faq-answer">
+        <p>Da, utilizarea platformei este complet gratuită, cu opțiuni premium opționale.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================ FOOTER SECTION ================ -->
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <h3>MemeVerse</h3>
+        <p>Comunitatea #1 de meme-uri din România. Alătură-te și tu!</p>
+      </div>
+      <div class="footer-links">
+        <h4>Link-uri utile</h4>
+        <ul>
+          <li><a href="#home">Acasă</a></li>
+          <li><a href="#gallery">Meme-uri</a></li>
+          <li><a href="#leaderboard">Leaderboard</a></li>
+          <li><a href="#monetizare">Monetizare</a></li>
+        </ul>
+      </div>
+      <div class="footer-social">
+        <h4>Urmărește-ne</h4>
+        <a href="#">Facebook</a>
+        <a href="#">Instagram</a>
+        <a href="#">TikTok</a>
+        <a href="#">YouTube</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 MemeVerse. Toate drepturile rezervate.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
